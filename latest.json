@@ -17,7 +17,9 @@
     "min_allowed_version": "3.9.0",
     "force_update": false,
     "revoked_machines": [],
-    "extended_machines": {},
+    "extended_machines": {
+      "DP-ZC9W-9QAA-BVMJ": "2026-12-21"
+    },
     "permanent_machines": []
   }
 }
