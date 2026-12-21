@@ -1,30 +1,26 @@
 {
-    "version":  "3.9.7",
-    "release_date":  "2026-12-20",
-    "notes":  "Sửa lỗi khởi động sớm không hiện menu DP Công Cụ trên cả JDPaint 5.21 (x86) và ArtForm 3.5 / ArtPaint 1.0 (x64). Tự động thông báo cập nhật bản mới ra màn hình mỗi khi có phiên bản mới trên GitHub. Bộ Mái 3D bổ sung hai chế độ lưu mái Đao/Ống, chọn thủ công mặt trên và mặt bụng, khóa chiều cao theo nhịp vòm và bốn ô vector cho Mái vòm tự do.",
-    "x86_url":  "https://github.com/daipham1906-dev/DP-Cong-Cu-Update/releases/download/v3.9.7/VectorJoinOpen.plg",
-    "x86_sha256":  "b0106dce4af6f2c042ee26262c91e4df35880a8a5a674212dc80640888a73338",
-    "x64_url":  "https://github.com/daipham1906-dev/DP-Cong-Cu-Update/releases/download/v3.9.7/VectorJoinOpen64.plg",
-    "x64_sha256":  "647d535bae7de56dd35faa1b294010e18221eea97970bcf81b02509d7f034eaa",
-    "trial_x86_url":  "https://github.com/daipham1906-dev/DP-Cong-Cu-Update/releases/download/v3.9.7/VectorJoinOpen.plg",
-    "trial_x86_sha256":  "b0106dce4af6f2c042ee26262c91e4df35880a8a5a674212dc80640888a73338",
-    "trial_x64_url":  "https://github.com/daipham1906-dev/DP-Cong-Cu-Update/releases/download/v3.9.7/VectorJoinOpen64.plg",
-    "trial_x64_sha256":  "647d535bae7de56dd35faa1b294010e18221eea97970bcf81b02509d7f034eaa",
-    "trial_policy":  {
-                         "kill_switch":  false,
-                         "kill_message":  "",
-                         "global_extra_days":  0,
-                         "min_allowed_version":  "3.9.0",
-                         "force_update":  false,
-                         "revoked_machines":  [
-
-                                              ],
-                         "extended_machines":  {
-                                                   "DP-ZC9W-9QAA-BVMJ":  "2026-12-21",
-                                                   "DP-KCKZ-YSYQ-P3D9":  "2026-12-21"
-                                               },
-                         "permanent_machines":  [
-
-                                                ]
-                     }
+  "version": "3.9.7",
+  "release_date": "2026-12-21",
+  "notes": "v3.9.7: Mai vom tu do (offset phap tuyen 2D, goc cheo dong tam mat truoc/sau, chia doi phao cung loi tranh ham ech, xuat 2 mat nhanh 19ms, thu vien chi phao rieng ChiPhaoVom co xem truc quan & doi Vai phang X, lien ket 2 chieu Cao tong Z - Day bung - Offset); tach rieng 2 kho mai khach/may chu; chia ong M1/M2/M3.",
+  "x86_url": "https://github.com/daipham1906-dev/DP-Cong-Cu-Update/releases/download/v3.9.7/VectorJoinOpen.plg",
+  "x86_sha256": "ffa27fcb237ff09d3c6cb36ca41bd3802fd5d201b9a93d0424e2330ab3c56338",
+  "x64_url": "https://github.com/daipham1906-dev/DP-Cong-Cu-Update/releases/download/v3.9.7/VectorJoinOpen64.plg",
+  "x64_sha256": "c114da910070631d3e23465a6182945bde5acfee8fc9f45dd1a366a696c3a1b5",
+  "trial_x86_url": "https://github.com/daipham1906-dev/DP-Cong-Cu-Update/releases/download/v3.9.7/VectorJoinOpen.plg",
+  "trial_x86_sha256": "ffa27fcb237ff09d3c6cb36ca41bd3802fd5d201b9a93d0424e2330ab3c56338",
+  "trial_x64_url": "https://github.com/daipham1906-dev/DP-Cong-Cu-Update/releases/download/v3.9.7/VectorJoinOpen64.plg",
+  "trial_x64_sha256": "c114da910070631d3e23465a6182945bde5acfee8fc9f45dd1a366a696c3a1b5",
+  "trial_policy": {
+    "kill_switch": false,
+    "kill_message": "",
+    "global_extra_days": 0,
+    "min_allowed_version": "3.9.0",
+    "force_update": false,
+    "revoked_machines": [],
+    "extended_machines": {
+      "DP-ZC9W-9QAA-BVMJ": "2026-12-21",
+      "DP-KCKZ-YSYQ-P3D9": "2026-12-21"
+    },
+    "permanent_machines": []
+  }
 }
