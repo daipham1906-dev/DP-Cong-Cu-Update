@@ -1,15 +1,15 @@
 {
   "version": "3.9.7",
   "release_date": "2026-12-21",
-  "notes": "v3.9.7: Va loi ong ngoi Kieu 2 dam vao mep guong tren mai them (.dpr); Mai vom tu do (offset phap tuyen 2D, goc cheo dong tam mat truoc/sau, chia doi phao cung loi tranh ham ech, xuat 2 mat nhanh 19ms, thu vien chi phao rieng ChiPhaoVom); tach rieng 2 kho mai khach/may chu; chia ong M1/M2/M3.",
+  "notes": "v3.9.7: Co gian nen mai 9-slice bao ve cung duoi goc 1:1 (tailGuardXOld/YOld), co dinh khoang cach dinh ong ngoi toi mep chi mat guong 2.0mm cho moi mau .dpr (kTubeToLipMm=2.0f), va loi ong ngoi Kieu 2 dam vao mep guong; Mai vom tu do & tach rieng 2 kho mai khach/may chu.",
   "x86_url": "https://github.com/daipham1906-dev/DP-Cong-Cu-Update/releases/download/v3.9.7/VectorJoinOpen.plg",
-  "x86_sha256": "0d7392b711ba39a54ef99a76974c4146b25a025bcd1700c571852fb0f049b179",
+  "x86_sha256": "11e78463e774f29365762b576a0c4845899fc0673e9cdc797b2e295a494e98f0",
   "x64_url": "https://github.com/daipham1906-dev/DP-Cong-Cu-Update/releases/download/v3.9.7/VectorJoinOpen64.plg",
-  "x64_sha256": "c0ea01e042a4d8ea5eb43c268371ce834a9187a17a9854b30012707babd10d24",
+  "x64_sha256": "0ac3eb0045444c94e3845bd7f7341988c5494205f07e4810ec314e2a27ab0808",
   "trial_x86_url": "https://github.com/daipham1906-dev/DP-Cong-Cu-Update/releases/download/v3.9.7/VectorJoinOpen.plg",
-  "trial_x86_sha256": "0d7392b711ba39a54ef99a76974c4146b25a025bcd1700c571852fb0f049b179",
+  "trial_x86_sha256": "11e78463e774f29365762b576a0c4845899fc0673e9cdc797b2e295a494e98f0",
   "trial_x64_url": "https://github.com/daipham1906-dev/DP-Cong-Cu-Update/releases/download/v3.9.7/VectorJoinOpen64.plg",
-  "trial_x64_sha256": "c0ea01e042a4d8ea5eb43c268371ce834a9187a17a9854b30012707babd10d24",
+  "trial_x64_sha256": "0ac3eb0045444c94e3845bd7f7341988c5494205f07e4810ec314e2a27ab0808",
   "trial_policy": {
     "kill_switch": false,
     "kill_message": "",
@@ -18,8 +18,8 @@
     "force_update": false,
     "revoked_machines": [],
     "extended_machines": {
-      "DP-ZC9W-9QAA-BVMJ": "2026-12-25",
-      "DP-KCKZ-YSYQ-P3D9": "2026-12-25"
+      "DP-ZC9W-9QAA-BVMJ": "2026-12-21",
+      "DP-KCKZ-YSYQ-P3D9": "2026-12-21"
     },
     "permanent_machines": []
   }
