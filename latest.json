@@ -1,26 +1,31 @@
 {
-  "version": "4.0.4",
-  "release_date": "2026-12-23",
-  "notes": "Cập nhật DP Công Cụ v4.0.4:\n- Sửa triệt để lỗi lệch mép & khung vector đỏ trên Bộ 2–3 Mái dùng mẫu kho .dpr.\n- Thêm tùy chọn Có mái cánh (1 nửa mái bình thường, đủ 2 góc đao trên, phần cuối đuôi là nền mái phẳng rộng 1/2 ống mái Ø/2, chọn kiểu mái riêng và lưu đủ vào Preset .dpp).\n- Thêm chế độ Xuất chồng từng mái (Trên + Bụng khớp 3D) và Xuất chồng cả bộ 2–3 mái kèm khối Hộp nem 3D; đồng bộ khớp kín đỉnh ống khi Khe 2 mặt = 0 giống 100% 1 mái đơn.\n- Nâng cường bảo vệ chống sửa đổi tệp và dịch ngược.",
-  "x86_url": "https://github.com/daipham1906-dev/DP-Cong-Cu-Update/releases/download/v4.0.4/VectorJoinOpen.plg",
-  "x86_sha256": "3662cbe4e1202fe7bcfaf29a09964523582965ced2454030dbaaed0f108ce206",
-  "x64_url": "https://github.com/daipham1906-dev/DP-Cong-Cu-Update/releases/download/v4.0.4/VectorJoinOpen64.plg",
-  "x64_sha256": "ddda9f411908e2e1583d9538f84195094b412271c01a5543224a14bc8722dd3b",
-  "trial_x86_url": "https://github.com/daipham1906-dev/DP-Cong-Cu-Update/releases/download/v4.0.4/VectorJoinOpen.plg",
-  "trial_x86_sha256": "3662cbe4e1202fe7bcfaf29a09964523582965ced2454030dbaaed0f108ce206",
-  "trial_x64_url": "https://github.com/daipham1906-dev/DP-Cong-Cu-Update/releases/download/v4.0.4/VectorJoinOpen64.plg",
-  "trial_x64_sha256": "ddda9f411908e2e1583d9538f84195094b412271c01a5543224a14bc8722dd3b",
+  "version": "4.2.0",
+  "release_date": "2026-12-27",
+  "notes": "Khắc chữ bia: máy tự kéo chữ kín mặt bia, dấu luôn tách khỏi chữ theo đúng dao (mặc định mũi đầu 3 mm), cả chữ chìm và chữ nổi; chạy cả loạt theo danh sách tên. Khắc chữ bia được mở riêng cho từng máy, gửi Mã Máy qua Zalo để nhận mã. Bộ Mái 3D: sửa góc mái chùa. JDPaint: hết khựng định kỳ khi mở bản vẽ nặng. Dùng thử: mỗi tính năng 1 lần, tính năng Pro Max cần kích hoạt. Bỏ nhóm Xuất file CNC và Thanh lệnh nhanh.",
+  "x86_url": "https://github.com/daipham1906-dev/DP-Cong-Cu-Update/releases/download/v4.2.0/VectorJoinOpen.plg",
+  "x86_sha256": "c5179c56a4ff1e292da72a39eddf73e78f2ef31e76255e5cdf82e9369d7dfdcd",
+  "x64_url": "https://github.com/daipham1906-dev/DP-Cong-Cu-Update/releases/download/v4.2.0/VectorJoinOpen64.plg",
+  "x64_sha256": "f305d316df3ca4c9a0727a7c61b730c3f33c3a8641885328ce20ea8b6e96ddce",
+  "trial_x86_url": "https://github.com/daipham1906-dev/DP-Cong-Cu-Update/releases/download/v4.2.0/VectorJoinOpen.plg",
+  "trial_x86_sha256": "c5179c56a4ff1e292da72a39eddf73e78f2ef31e76255e5cdf82e9369d7dfdcd",
+  "trial_x64_url": "https://github.com/daipham1906-dev/DP-Cong-Cu-Update/releases/download/v4.2.0/VectorJoinOpen64.plg",
+  "trial_x64_sha256": "f305d316df3ca4c9a0727a7c61b730c3f33c3a8641885328ce20ea8b6e96ddce",
   "trial_policy": {
     "kill_switch": false,
     "kill_message": "",
     "global_extra_days": 0,
-    "min_allowed_version": "3.9.0",
-    "force_update": false,
+    "offline_grace_days": 3,
+    "min_allowed_version": "4.2.0",
+    "force_update": true,
     "revoked_machines": [],
     "extended_machines": {
       "DP-ZC9W-9QAA-BVMJ": "2027-12-30",
       "DP-KCKZ-YSYQ-P3D9": "2027-12-30"
     },
-    "permanent_machines": []
+    "permanent_machines": [],
+    "pro_extended_machines": {},
+    "pro_permanent_machines": [],
+    "standard_extended_machines": {},
+    "standard_permanent_machines": []
   }
 }
