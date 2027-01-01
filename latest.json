@@ -1,5 +1,5 @@
 {
-  "version": "4.4.0",
+  "version": "3.9.0",
   "release_date": "2027-01-01",
   "notes": "Cập nhật DP Công Cụ v4.4.0:\n- Nâng cấp đột phá đường dao CNC 3D siêu mượt ngang ArtForm gốc (Xuất file CNC mặt cong / phẳng): giữ nguyên lưới mẫu gốc 1:1 (không ép bẹp tấm dài) kết hợp nhân tính tiếp xúc trực tiếp trên bề mặt 3D cho đủ 6 loại mũi dao, giảm > 78% răng cưa và khử triệt để ăn lẹm; vá an toàn nối dòng khi chạy nhiều lớp, bổ sung ô Từ Z- để rạch chỉ / cắt lọng trên mặt phôi đã chạy CNC âm, rút gọn hàng nghìn dòng G-code vụn ở đường Rà phôi & Cắt lọng chống dần máy CNC, tự nhận diện hướng đa ô & ghi rõ số vòng rà.\n- Nâng cấp Xuất hàng loạt & Ảnh tham chiếu HD: thêm nút Đổi tên... đặt tên riêng + tích chọn từng tấm & chống trùng tên tự động, hỏi xác nhận trước khi ghi đè tệp cũ, thêm nút Mới xuất lưu 30 lần xuất gần nhất (nhớ dấu vân tay bề mặt theo đơn hàng); đồng bộ khung Củ đục & 4 khung ảnh tham chiếu .JPG to rõ không cắt dấu gốc X0,Y0, đổi tiêu đề ảnh bằng đúng tên tệp, hiển thị số liệu thật từng công đoạn & từng tệp cho cả .NC lẫn .ENG; mở rộng khung View 3D thêm 72%.\n- Nâng cấp Xem Mẫu Pro — hết triệt để lỗi đơ & tự thoát: sửa hoàn toàn lỗi văng khi đổi thư mục kho hoặc quét lại, chuyển toàn bộ nạp ảnh xem trước sang luồng nền hủy tức thì (cuộn & bấm mượt 60 FPS kể cả gặp tệp .NC/.ENG/.STL/.BMP dung lượng lớn, đóng hộp tức thì < 0,1 giây, 0 rò rỉ GDI), tăng tốc đọc .STL & .BMP lớn và nâng trần kho 64-bit lên 60.000 mẫu.\n- Nâng cấp Lấy đường tim CNC từ vector 2D (Chữ Thọ tròn & hoa văn phức tạp): lấp kín hồ góc nhọn, khóa chống cắt xuyên đá, tự tách khe kín hẹp bên trong và đo chuẩn bề rộng thành; ổn định đọc tệp > 32 MB trong Mô phỏng CNC & giữ chuẩn tốc độ F trong Soi dòng mất điện.",
   "x86_url": "https://github.com/daipham1906-dev/DP-Cong-Cu-Update/releases/download/v4.4.0/VectorJoinOpen.plg",
@@ -15,8 +15,8 @@
     "kill_message": "",
     "global_extra_days": 0,
     "offline_grace_days": 0,
-    "min_allowed_version": "4.3.0",
-    "force_update": true,
+    "min_allowed_version": "3.9.0",
+    "force_update": false,
     "revoked_machines": [],
     "extended_machines": {
       "DP-ZC9W-9QAA-BVMJ": "2027-12-30",
